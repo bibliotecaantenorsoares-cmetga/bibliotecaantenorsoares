@@ -1,0 +1,22 @@
+BIBLIOTECA DO CME ANTENOR SOARES - COMO INSTALAR
+
+1. Clique com o botão direito no arquivo .zip e escolha "Extrair tudo".
+   Extraia na pasta Documentos. Não abra o programa de dentro do .zip.
+
+2. Na pasta Biblioteca, clique com o botão direito em
+   Biblioteca_Antenor_Soares.html e crie um atalho na área de trabalho:
+   "Mostrar mais opções" (Windows 11), "Enviar para",
+   "Área de trabalho (criar atalho)".
+
+3. Na área de trabalho, mude o nome do atalho para: Biblioteca
+
+4. Para colocar o ícone: botão direito no atalho, "Propriedades",
+   "Alterar ícone", "Procurar". Escolha Icone_Biblioteca.ico.
+
+5. Abra pelo atalho, sempre no mesmo navegador (Edge ou Chrome).
+
+6. Cópia de segurança: instale o "Google Drive para computador" e entre com
+   o e-mail da biblioteca. No programa, clique em "Escolher onde guardar"
+   e selecione uma pasta do "Meu Drive".
+
+Depois de instalar, não mude a pasta Biblioteca de lugar.
